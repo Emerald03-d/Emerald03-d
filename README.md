@@ -8,6 +8,7 @@ Hi, I'm **Emerald Oludunsin** — Data Analyst based in Lagos, Nigeria.
 * Excel Sales Database Functions Analysis
 * Power BI Sales Dashboard
 * Excel Data Cleaning & Analysis
+* Excel DGM Dashboard
 * SQL Projects (coming soon)
 * Python and R projects (coming soon)
 
