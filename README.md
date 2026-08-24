@@ -10,7 +10,7 @@ Hi, I'm **Emerald Oludunsin** — Data Analyst based in Lagos, Nigeria.
 * Excel Data Cleaning & Analysis
 * Excel DGM Dashboard
 * SQL Projects
-* Python projects (coming soon)
+* Python projects 
 
 🛠 **Tech Stack:** Excel · SQL · Power BI · Python · R · Git/GitHub · Google Sheets
 
