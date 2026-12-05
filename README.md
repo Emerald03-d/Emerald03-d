@@ -1,31 +1,29 @@
-## Hi there 👋
-Hi, I'm **Emerald Oludunsin** — Data Analyst based in Lagos, Nigeria.
+# Hi, I'm Emerald Oludunsin 👋
 
-📊 I analyze data, build interactive dashboards, and transform raw data into actionable insights for data-driven decision-making.
+📍 **Data Analyst | Lagos, Nigeria**
 
-🚀 **Featured Projects:**
+I am a Google-certified Data Analyst with a B.Tech. in Statistics and experience across data analytics, business operations, HR, and customer service. I use data to uncover insights, identify trends, solve business problems, and support informed decision-making.
 
-* Excel Sales Database Functions Analysis
-* Power BI Sales Dashboard
-* Excel Data Cleaning & Analysis
-* Excel DGM Dashboard
-* SQL Projects
-* Python projects 
+### 📊 Featured Projects
+- Excel Sales Analysis & Dashboard
+- Power BI SwiftRoute Logistics Dashboard
+- Power BI Sales Dashboard
+- SQL Data Analysis Projects
+- Python HR Data Analysis
+- Excel Data Cleaning & Analysis
 
-🛠 **Tech Stack:** Excel · SQL · Power BI · Python · R · Git/GitHub · Google Sheets
+### 🛠️ Technical Skills
+Excel | Google Sheets | SQL | Power BI | Tableau | Python | R | Pandas | Matplotlib | Seaborn | Git & GitHub
 
-🎓 **B.Tech. Statistics**
+### 🎓 Education & Certifications
+- B.Tech. Statistics
+- Google Data Analytics Professional Certificate
+- Mastercard Foundation Associates Program Fellow
+- Stanbic IBTC DiSEP 5.0 (Financial Analytics)
 
-🏆 **Stanbic IBTC DISEP 5.0 — Financial Analytics Training** 
+### 🤝 Let's Connect
+- 📧 emeraldoludunsin@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/emerald-oludunsin-13a28b296/)
+- 🌐 [GitHub](https://github.com/Emerald03-d)
 
-🌍 Mastercard Foundation Associates Program
-
-📚 **Google Data Analytics Professional Certificate (In View)**
-
-📫 **Email:** emeraldoludunsin@gmail.com
-
-💼 **LinkedIn:** https://www.linkedin.com/in/emerald-oludunsin-13a28b296/
-
-🌐 **GitHub:** github.com/Emerald03-d
-
-Open to Data Analyst roles and opportunities.
+**Open to Data Analyst opportunities and collaborations.**
